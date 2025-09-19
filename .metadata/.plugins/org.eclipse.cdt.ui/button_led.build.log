@@ -1,0 +1,10 @@
+18:59:34 **** Incremental Build of configuration Debug for project button_led ****
+make -j4 all 
+arm-none-eabi-size  button_led.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9660	      9	   1572	  11241	   2be9	button_led.elf
+Finished building: default.size.stdout
+ 
+
+18:59:35 Build Finished. 0 errors, 0 warnings. (took 1s.323ms)
+

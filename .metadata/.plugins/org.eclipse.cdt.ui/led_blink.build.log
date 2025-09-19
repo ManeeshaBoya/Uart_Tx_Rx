@@ -1,0 +1,10 @@
+15:46:08 **** Incremental Build of configuration Debug for project led_blink ****
+make -j4 all 
+arm-none-eabi-size  led_blink.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9680	      9	   1572	  11261	   2bfd	led_blink.elf
+Finished building: default.size.stdout
+ 
+
+15:46:09 Build Finished. 0 errors, 0 warnings. (took 1s.371ms)
+
